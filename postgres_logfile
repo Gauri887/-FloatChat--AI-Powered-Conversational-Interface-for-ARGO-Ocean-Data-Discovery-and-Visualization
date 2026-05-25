@@ -1,0 +1,36 @@
+2026-02-14 12:15:49.573 IST [4124] FATAL:  lock file "postmaster.pid" already exists
+2026-02-14 12:15:49.573 IST [4124] HINT:  Is another postmaster (PID 10640) running in data directory "D:/Float-Chat-main/postgres_data"?
+2026-02-14 12:16:01.884 IST [12504] FATAL:  lock file "postmaster.pid" already exists
+2026-02-14 12:16:01.884 IST [12504] HINT:  Is another postmaster (PID 10640) running in data directory "D:/Float-Chat-main/postgres_data"?
+2026-02-14 12:21:32.799 IST [18444] FATAL:  lock file "postmaster.pid" already exists
+2026-02-14 12:21:32.799 IST [18444] HINT:  Is another postmaster (PID 6352) running in data directory "D:/Float-Chat-main/postgres_data"?
+2026-02-14 12:21:46.769 IST [18796] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:21:46.777 IST [18796] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:21:46.777 IST [18796] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:21:47.028 IST [15008] LOG:  database system was interrupted; last known up at 2026-02-14 12:16:59 IST
+2026-02-14 12:21:48.557 IST [15008] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:21:48.568 IST [15008] LOG:  redo starts at 0/1D0675A0
+2026-02-14 12:21:48.569 IST [15008] LOG:  invalid record length at 0/1D0675D8: expected at least 24, got 0
+2026-02-14 12:21:48.569 IST [15008] LOG:  redo done at 0/1D0675A0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-14 12:21:48.578 IST [16972] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:21:48.595 IST [16972] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.021 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1D0675D8, redo lsn=0/1D0675D8
+2026-02-14 12:21:48.602 IST [18796] LOG:  database system is ready to accept connections
+2026-02-14 12:23:25.632 IST [21080] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 12:23:25.632 IST [21080] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 12:30:59.396 IST [21080] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-14 12:31:00.687 IST [18796] LOG:  background worker "logical replication launcher" (PID 18808) was terminated by exception 0xC000013A
+2026-02-14 12:31:00.687 IST [18796] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:31:00.687 IST [18796] LOG:  terminating any other active server processes
+2026-02-14 12:31:00.695 IST [18796] LOG:  received fast shutdown request
+^C2026-02-14 12:38:27.451 IST [10532] FATAL:  lock file "postmaster.pid" already exists
+2026-02-14 12:38:27.451 IST [10532] HINT:  Is another postmaster (PID 3032) running in data directory "D:/Float-Chat-main/postgres_data"?
+2026-02-14 12:38:48.254 IST [20052] FATAL:  lock file "postmaster.pid" already exists
+2026-02-14 12:38:48.254 IST [20052] HINT:  Is another postmaster (PID 3032) running in data directory "D:/Float-Chat-main/postgres_data"?
+2026-02-14 12:50:20.919 IST [18276] FATAL:  lock file "postmaster.pid" already exists
+2026-02-14 12:50:20.919 IST [18276] HINT:  Is another postmaster (PID 3032) running in data directory "D:/Float-Chat-main/postgres_data"?

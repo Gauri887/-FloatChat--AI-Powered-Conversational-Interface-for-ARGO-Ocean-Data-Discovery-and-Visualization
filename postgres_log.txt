@@ -1,0 +1,728 @@
+2026-01-28 14:59:43.880 IST [205132] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-28 14:59:43.884 IST [205132] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-28 14:59:43.884 IST [205132] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-28 14:59:44.107 IST [205348] LOG:  database system was shut down at 2026-01-28 14:59:28 IST
+2026-01-28 14:59:44.116 IST [205132] LOG:  database system is ready to accept connections
+2026-01-28 15:02:31.428 IST [212328] ERROR:  extension "postgis" is not available
+2026-01-28 15:02:31.428 IST [212328] HINT:  The extension must first be installed on the system where PostgreSQL is running.
+2026-01-28 15:02:31.428 IST [212328] STATEMENT:  CREATE EXTENSION postgis;
+2026-01-28 15:04:43.994 IST [205608] LOG:  checkpoint starting: time
+2026-01-28 15:06:36.292 IST [205608] LOG:  checkpoint complete: wrote 1046 buffers (6.4%), wrote 3 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=111.697 s, sync=0.541 s, total=112.299 s; sync files=319, longest=0.007 s, average=0.002 s; distance=5061 kB, estimate=5061 kB; lsn=0/1CE2C78, redo lsn=0/1CE2BE8
+2026-01-28 15:17:46.648 IST [41768] FATAL:  password authentication failed for user "postgres"
+2026-01-28 15:17:46.648 IST [41768] DETAIL:  Password does not match for user "postgres".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 15:17:46.702 IST [41792] FATAL:  password authentication failed for user "postgres"
+2026-01-28 15:17:46.702 IST [41792] DETAIL:  Password does not match for user "postgres".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 15:19:03.609 IST [205608] LOG:  shutting down
+2026-01-28 15:19:03.609 IST [205132] LOG:  received fast shutdown request
+2026-01-28 15:19:03.609 IST [189924] ERROR:  canceling statement due to user request
+2026-01-28 15:19:03.618 IST [205608] LOG:  checkpoint starting: shutdown immediate
+2026-01-28 15:19:03.619 IST [205132] LOG:  aborting any active transactions
+2026-01-28 15:19:03.621 IST [205132] LOG:  background worker "logical replication launcher" (PID 189924) exited with exit code 1
+2026-01-28 15:19:03.634 IST [205608] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.025 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=4555 kB; lsn=0/1CE2D28, redo lsn=0/1CE2D28
+2026-01-28 15:19:03.712 IST [205132] LOG:  database system is shut down
+2026-01-28 15:25:18.480 IST [71412] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-28 15:25:18.483 IST [71412] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-28 15:25:18.483 IST [71412] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-28 15:25:18.598 IST [68024] LOG:  database system was shut down at 2026-01-28 15:19:03 IST
+2026-01-28 15:25:18.607 IST [71412] LOG:  database system is ready to accept connections
+2026-01-28 15:27:07.004 IST [78080] ERROR:  role "argo_user" already exists
+2026-01-28 15:27:07.004 IST [78080] STATEMENT:  CREATE USER argo_user WITH PASSWORD 'MyPostgres123!';
+2026-01-28 15:27:07.010 IST [78080] ERROR:  database "argo_db" already exists
+2026-01-28 15:27:07.010 IST [78080] STATEMENT:  CREATE DATABASE argo_db OWNER argo_user;
+2026-01-28 15:30:18.592 IST [228360] LOG:  checkpoint starting: time
+2026-01-28 15:31:40.866 IST [71412] LOG:  received fast shutdown request
+2026-01-28 15:31:40.867 IST [55584] ERROR:  canceling statement due to user request
+2026-01-28 15:31:40.877 IST [71412] LOG:  aborting any active transactions
+2026-01-28 15:31:40.878 IST [56432] FATAL:  terminating connection due to administrator command
+2026-01-28 15:31:40.882 IST [71412] LOG:  background worker "logical replication launcher" (PID 55584) exited with exit code 1
+2026-01-28 15:31:41.031 IST [228360] LOG:  checkpoint complete: wrote 1212 buffers (7.4%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=82.278 s, sync=0.146 s, total=82.440 s; sync files=108, longest=0.005 s, average=0.002 s; distance=10679 kB, estimate=10679 kB; lsn=0/275FF88, redo lsn=0/2750B10
+2026-01-28 15:31:41.033 IST [228360] LOG:  shutting down
+2026-01-28 15:31:41.035 IST [228360] LOG:  checkpoint starting: shutdown immediate
+2026-01-28 15:31:41.055 IST [228360] LOG:  checkpoint complete: wrote 10 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.009 s, total=0.022 s; sync files=6, longest=0.002 s, average=0.002 s; distance=61 kB, estimate=9617 kB; lsn=0/2760018, redo lsn=0/2760018
+2026-01-28 15:31:41.078 IST [71412] LOG:  database system is shut down
+2026-01-28 16:04:25.109 IST [194132] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-28 16:04:25.115 IST [194132] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-28 16:04:25.116 IST [194132] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-28 16:04:25.249 IST [193740] LOG:  database system was shut down at 2026-01-28 15:31:41 IST
+2026-01-28 16:04:25.263 IST [194132] LOG:  database system is ready to accept connections
+2026-01-28 16:04:57.817 IST [199028] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:04:57.817 IST [199028] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:05:08.040 IST [199672] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:05:08.040 IST [199672] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:05:12.093 IST [195724] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:05:12.093 IST [195724] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:05:14.339 IST [201296] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:05:14.339 IST [201296] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:05:15.034 IST [201248] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:05:15.034 IST [201248] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:07:59.441 IST [198860] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:07:59.441 IST [198860] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:08:26.427 IST [16884] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:08:26.427 IST [16884] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:09:11.346 IST [209748] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:09:11.346 IST [209748] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:09:25.242 IST [193888] LOG:  checkpoint starting: time
+2026-01-28 16:09:25.313 IST [193888] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.072 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/2760120, redo lsn=0/27600C8
+2026-01-28 16:09:35.037 IST [210420] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:09:35.037 IST [210420] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:10:05.295 IST [191196] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:10:05.295 IST [191196] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:14:25.310 IST [193888] LOG:  checkpoint starting: time
+2026-01-28 16:14:25.755 IST [193888] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.318 s, sync=0.054 s, total=0.446 s; sync files=3, longest=0.050 s, average=0.018 s; distance=19 kB, estimate=19 kB; lsn=0/2764E80, redo lsn=0/2764DF0
+2026-01-28 16:19:25.755 IST [193888] LOG:  checkpoint starting: time
+2026-01-28 16:19:25.885 IST [193888] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.101 s, sync=0.008 s, total=0.131 s; sync files=1, longest=0.008 s, average=0.008 s; distance=4 kB, estimate=17 kB; lsn=0/2766230, redo lsn=0/27661D8
+2026-01-28 16:39:44.634 IST [194132] LOG:  client backend (PID 228712) was terminated by exception 0xC000013A
+2026-01-28 16:39:44.634 IST [194132] DETAIL:  Failed process was running: SELECT n.nspname as "Schema",
+	  c.relname as "Name",
+	  CASE c.relkind WHEN 'r' THEN 'table' WHEN 'v' THEN 'view' WHEN 'm' THEN 'materialized view' WHEN 'i' THEN 'index' WHEN 'S' THEN 'sequence' WHEN 't' THEN 'TOAST table' WHEN 'f' THEN 'foreign table' WHEN 'p' THEN 'partitioned table' WHEN 'I' THEN 'partitioned index' END as "Type",
+	  pg_catalog.pg_get_userbyid(c.relowner) as "Owner"
+	FROM pg_catalog.pg_class c
+	     LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace
+	     LEFT JOIN pg_catalog.pg_am am ON am.oid = c.relam
+	WHERE c.relkind IN ('r','p','')
+	      AND n.nspname <> 'pg_catalog'
+	      AND n.nspname !~ '^pg_toast'
+	      AND n.nspname <> 'information_schema'
+	  AND pg_catalog.pg_table_is_visible(c.oid)
+	ORDER BY 1,2;
+2026-01-28 16:39:44.634 IST [194132] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-01-28 16:39:44.635 IST [194132] LOG:  terminating any other active server processes
+2026-01-28 16:39:44.654 IST [194132] LOG:  received fast shutdown request
+^C2026-01-28 16:42:44.147 IST [93500] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-28 16:42:44.151 IST [93500] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-28 16:42:44.151 IST [93500] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-28 16:42:44.347 IST [228060] LOG:  database system was interrupted; last known up at 2026-01-28 16:19:25 IST
+2026-01-28 16:42:45.730 IST [228060] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-01-28 16:42:45.738 IST [228060] LOG:  redo starts at 0/27661D8
+2026-01-28 16:42:45.738 IST [228060] LOG:  invalid record length at 0/27662E0: expected at least 24, got 0
+2026-01-28 16:42:45.738 IST [228060] LOG:  redo done at 0/27662A8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-01-28 16:42:45.744 IST [75348] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-01-28 16:42:45.764 IST [75348] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.024 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/27662E0, redo lsn=0/27662E0
+2026-01-28 16:42:45.773 IST [93500] LOG:  database system is ready to accept connections
+2026-01-28 16:50:10.921 IST [124984] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:50:10.921 IST [124984] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 16:57:45.780 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 16:57:45.958 IST [75348] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.108 s, sync=0.009 s, total=0.178 s; sync files=2, longest=0.008 s, average=0.005 s; distance=3 kB, estimate=3 kB; lsn=0/2767028, redo lsn=0/2766FD0
+2026-01-28 16:59:30.614 IST [166148] FATAL:  password authentication failed for user "argo_user"
+2026-01-28 16:59:30.614 IST [166148] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-28 17:07:45.978 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 17:12:15.327 IST [75348] LOG:  checkpoint complete: wrote 5804 buffers (35.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 6 recycled; write=269.065 s, sync=0.162 s, total=269.350 s; sync files=61, longest=0.051 s, average=0.003 s; distance=98090 kB, estimate=98090 kB; lsn=0/985ED60, redo lsn=0/87319A0
+2026-01-28 17:12:45.334 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 17:12:47.179 IST [75348] LOG:  checkpoint complete: wrote 16 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=1.736 s, sync=0.050 s, total=1.846 s; sync files=10, longest=0.036 s, average=0.005 s; distance=17589 kB, estimate=90040 kB; lsn=0/985EEE0, redo lsn=0/985EE50
+2026-01-28 17:57:45.233 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 18:02:15.105 IST [75348] LOG:  checkpoint complete: wrote 7465 buffers (45.6%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 7 recycled; write=269.790 s, sync=0.026 s, total=269.873 s; sync files=20, longest=0.003 s, average=0.002 s; distance=106217 kB, estimate=106217 kB; lsn=0/100195E0, redo lsn=0/10019550
+2026-01-28 18:07:45.145 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 18:07:45.722 IST [75348] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.540 s, sync=0.010 s, total=0.577 s; sync files=2, longest=0.007 s, average=0.005 s; distance=24 kB, estimate=95598 kB; lsn=0/1001F860, redo lsn=0/1001F808
+2026-01-28 18:17:45.742 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 18:17:46.248 IST [75348] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.426 s, sync=0.013 s, total=0.506 s; sync files=4, longest=0.008 s, average=0.004 s; distance=22 kB, estimate=86040 kB; lsn=0/10025380, redo lsn=0/10025328
+2026-01-28 18:22:45.260 IST [75348] LOG:  checkpoint starting: time
+2026-01-28 18:22:45.514 IST [75348] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.220 s, sync=0.006 s, total=0.255 s; sync files=1, longest=0.006 s, average=0.006 s; distance=12 kB, estimate=77438 kB; lsn=0/100284D0, redo lsn=0/10028478
+2026-01-28 18:28:46.114 IST [93500] LOG:  client backend (PID 182960) was terminated by exception 0xC000013A
+2026-01-28 18:28:46.114 IST [93500] DETAIL:  Failed process was running: ROLLBACK
+2026-01-28 18:28:46.114 IST [93500] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-01-28 18:28:46.115 IST [93500] LOG:  terminating any other active server processes
+2026-01-28 18:28:46.115 IST [105044] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-01-28 18:28:46.151 IST [93500] LOG:  received fast shutdown request
+^C2026-01-29 11:11:23.941 IST [73416] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-29 11:11:23.948 IST [73416] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-29 11:11:23.948 IST [73416] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-29 11:11:24.147 IST [73364] LOG:  database system was interrupted; last known up at 2026-01-28 18:22:45 IST
+2026-01-29 11:11:26.104 IST [73364] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-01-29 11:11:26.113 IST [73364] LOG:  redo starts at 0/10028478
+2026-01-29 11:11:26.113 IST [73364] LOG:  invalid record length at 0/10028580: expected at least 24, got 0
+2026-01-29 11:11:26.113 IST [73364] LOG:  redo done at 0/10028548 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-01-29 11:11:26.120 IST [81136] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-01-29 11:11:26.137 IST [81136] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.020 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/10028580, redo lsn=0/10028580
+2026-01-29 11:11:26.147 IST [73416] LOG:  database system is ready to accept connections
+2026-01-29 11:16:26.145 IST [81136] LOG:  checkpoint starting: time
+2026-01-29 11:16:26.437 IST [81136] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.215 s, sync=0.008 s, total=0.292 s; sync files=1, longest=0.008 s, average=0.008 s; distance=15 kB, estimate=15 kB; lsn=0/1002C250, redo lsn=0/1002C1F8
+2026-01-29 11:46:26.488 IST [81136] LOG:  checkpoint starting: time
+2026-01-29 11:46:26.719 IST [81136] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.216 s, sync=0.004 s, total=0.232 s; sync files=2, longest=0.002 s, average=0.002 s; distance=10 kB, estimate=14 kB; lsn=0/1002EB58, redo lsn=0/1002EB00
+2026-01-29 12:22:38.510 IST [14352] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-01-29 12:23:46.386 IST [116444] ERROR:  column "location" does not exist at character 35
+2026-01-29 12:23:46.386 IST [116444] STATEMENT:  SELECT * FROM argo_profiles WHERE location = 'Mumbai, India';
+2026-01-29 12:24:40.824 IST [57728] FATAL:  password authentication failed for user "postgres"
+2026-01-29 12:24:40.824 IST [57728] DETAIL:  Password does not match for user "postgres".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-29 12:38:45.701 IST [73416] LOG:  io worker (PID 24692) was terminated by exception 0xFFFFFFFF
+2026-01-29 12:38:45.701 IST [73416] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-01-29 12:38:45.702 IST [73416] LOG:  terminating any other active server processes
+2026-01-29 13:11:16.306 IST [48632] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-29 13:11:16.310 IST [48632] LOG:  listening on IPv6 address "::1", port 5432
+2026-01-29 13:11:16.310 IST [48632] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-01-29 13:11:16.422 IST [106776] LOG:  database system was interrupted; last known up at 2026-01-29 11:46:26 IST
+2026-01-29 13:11:17.558 IST [106776] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-01-29 13:11:17.564 IST [106776] LOG:  redo starts at 0/1002EB00
+2026-01-29 13:11:17.564 IST [106776] LOG:  invalid record length at 0/1002EC08: expected at least 24, got 0
+2026-01-29 13:11:17.564 IST [106776] LOG:  redo done at 0/1002EBD0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-01-29 13:11:17.567 IST [30536] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-01-29 13:11:17.578 IST [30536] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.012 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1002EC08, redo lsn=0/1002EC08
+2026-01-29 13:11:17.582 IST [48632] LOG:  database system is ready to accept connections
+2026-01-29 13:13:59.318 IST [114684] FATAL:  password authentication failed for user "argo_user"
+2026-01-29 13:13:59.318 IST [114684] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-01-29 13:26:17.598 IST [30536] LOG:  checkpoint starting: time
+2026-01-29 13:30:47.066 IST [30536] LOG:  checkpoint complete: wrote 8818 buffers (53.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 6 recycled; write=269.388 s, sync=0.046 s, total=269.468 s; sync files=18, longest=0.017 s, average=0.003 s; distance=113096 kB, estimate=113096 kB; lsn=0/16EA2AA8, redo lsn=0/16EA0C90
+2026-01-29 13:46:17.092 IST [30536] LOG:  checkpoint starting: time
+2026-01-29 13:46:17.855 IST [30536] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.650 s, sync=0.056 s, total=0.764 s; sync files=5, longest=0.049 s, average=0.012 s; distance=32 kB, estimate=101789 kB; lsn=0/16EA9048, redo lsn=0/16EA8FF0
+2026-01-29 13:51:17.870 IST [30536] LOG:  checkpoint starting: time
+2026-01-29 13:51:18.509 IST [30536] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.529 s, sync=0.053 s, total=0.640 s; sync files=4, longest=0.046 s, average=0.014 s; distance=32 kB, estimate=91614 kB; lsn=0/16EB1070, redo lsn=0/16EB1018
+2026-01-29 14:01:17.525 IST [30536] LOG:  checkpoint starting: time
+2026-01-29 14:01:17.973 IST [30536] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.326 s, sync=0.055 s, total=0.449 s; sync files=3, longest=0.050 s, average=0.019 s; distance=18 kB, estimate=82454 kB; lsn=0/16EB5958, redo lsn=0/16EB5900
+2026-01-29 14:04:46.367 IST [210728] ERROR:  column "pres_adjusted" does not exist at character 8
+2026-01-29 14:04:46.367 IST [210728] STATEMENT:  SELECT PRES_ADJUSTED FROM argo_profiles WHERE lon = 68.35 AND lat = 17.35 ORDER BY time DESC LIMIT 1;
+2026-01-29 14:22:16.871 IST [48632] LOG:  client backend (PID 226520) was terminated by exception 0xC000013A
+2026-01-29 14:22:16.871 IST [48632] DETAIL:  Failed process was running: SELECT COUNT(*) FROM argo_profiles;
+2026-01-29 14:22:16.871 IST [48632] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-01-29 14:22:16.871 IST [48632] LOG:  terminating any other active server processes
+2026-01-29 14:22:16.906 IST [48632] LOG:  received fast shutdown request
+^C2026-02-14 11:27:09.881 IST [88976] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 11:27:09.887 IST [88976] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 11:27:09.888 IST [88976] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 11:27:10.074 IST [159444] LOG:  database system was interrupted; last known up at 2026-01-29 14:01:17 IST
+2026-02-14 11:27:12.250 IST [159444] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 11:27:12.260 IST [159444] LOG:  redo starts at 0/16EB5900
+2026-02-14 11:27:12.260 IST [159444] LOG:  invalid record length at 0/16EB5A08: expected at least 24, got 0
+2026-02-14 11:27:12.260 IST [159444] LOG:  redo done at 0/16EB59D0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-14 11:27:12.266 IST [156664] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 11:27:12.284 IST [156664] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.003 s, total=0.020 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/16EB5A08, redo lsn=0/16EB5A08
+2026-02-14 11:27:12.292 IST [88976] LOG:  database system is ready to accept connections
+2026-02-14 11:40:47.573 IST [156664] LOG:  shutting down
+2026-02-14 11:40:47.573 IST [88976] LOG:  received fast shutdown request
+2026-02-14 11:40:47.577 IST [156664] LOG:  checkpoint starting: shutdown immediate
+2026-02-14 11:40:47.580 IST [88976] LOG:  aborting any active transactions
+2026-02-14 11:40:47.580 IST [23320] FATAL:  terminating connection due to administrator command
+2026-02-14 11:40:47.583 IST [64700] FATAL:  terminating connection due to administrator command
+2026-02-14 11:40:47.587 IST [159096] ERROR:  canceling statement due to user request
+2026-02-14 11:40:47.632 IST [88976] LOG:  background worker "logical replication launcher" (PID 159096) exited with exit code 1
+2026-02-14 11:40:47.706 IST [156664] LOG:  checkpoint complete: wrote 68 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.022 s, sync=0.082 s, total=0.133 s; sync files=50, longest=0.004 s, average=0.002 s; distance=373 kB, estimate=373 kB; lsn=0/16F13190, redo lsn=0/16F13190
+2026-02-14 11:40:47.746 IST [88976] LOG:  database system is shut down
+2026-02-14 11:40:49.963 IST [233280] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 11:40:49.970 IST [233280] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 11:40:49.970 IST [233280] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 11:40:50.144 IST [234536] LOG:  database system was shut down at 2026-02-14 11:40:47 IST
+2026-02-14 11:40:50.209 IST [233280] LOG:  database system is ready to accept connections
+2026-02-14 11:43:07.865 IST [48124] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 11:43:07.865 IST [48124] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 11:45:21.475 IST [48124] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-14 11:45:21.475 IST [45652] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-14 11:45:22.460 IST [233280] LOG:  background worker "logical replication launcher" (PID 209080) was terminated by exception 0xC000013A
+2026-02-14 11:45:22.460 IST [233280] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 11:45:22.460 IST [233280] LOG:  terminating any other active server processes
+2026-02-14 11:45:22.518 IST [233280] LOG:  received fast shutdown request
+^C2026-02-14 11:46:05.652 IST [9288] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 11:46:05.659 IST [9288] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 11:46:05.659 IST [9288] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 11:46:05.746 IST [220432] LOG:  database system was interrupted; last known up at 2026-02-14 11:40:50 IST
+2026-02-14 11:46:07.248 IST [220432] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 11:46:07.257 IST [220432] LOG:  redo starts at 0/16F13208
+2026-02-14 11:46:07.611 IST [220432] LOG:  invalid record length at 0/1CEEFCB0: expected at least 24, got 0
+2026-02-14 11:46:07.611 IST [220432] LOG:  redo done at 0/1CEEFC78 system usage: CPU: user: 0.28 s, system: 0.06 s, elapsed: 0.35 s
+2026-02-14 11:46:07.662 IST [120792] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 11:46:07.931 IST [120792] LOG:  checkpoint complete: wrote 5791 buffers (35.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 6 recycled; write=0.068 s, sync=0.162 s, total=0.319 s; sync files=59, longest=0.028 s, average=0.003 s; distance=98162 kB, estimate=98162 kB; lsn=0/1CEEFCB0, redo lsn=0/1CEEFCB0
+2026-02-14 11:46:07.945 IST [9288] LOG:  database system is ready to accept connections
+2026-02-14 11:47:45.118 IST [20764] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 11:47:45.118 IST [20764] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 11:48:44.789 IST [120792] LOG:  shutting down
+2026-02-14 11:48:44.790 IST [9288] LOG:  received fast shutdown request
+2026-02-14 11:48:44.790 IST [65468] ERROR:  canceling statement due to user request
+2026-02-14 11:48:44.840 IST [120792] LOG:  checkpoint starting: shutdown immediate
+2026-02-14 11:48:44.842 IST [9288] LOG:  aborting any active transactions
+2026-02-14 11:48:44.842 IST [20764] FATAL:  terminating connection due to administrator command
+2026-02-14 11:48:44.856 IST [9288] LOG:  background worker "logical replication launcher" (PID 65468) exited with exit code 1
+2026-02-14 11:48:44.877 IST [120792] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.014 s, total=0.088 s; sync files=6, longest=0.003 s, average=0.003 s; distance=35 kB, estimate=88350 kB; lsn=0/1CEF8A60, redo lsn=0/1CEF8A60
+2026-02-14 11:48:45.123 IST [9288] LOG:  database system is shut down
+2026-02-14 11:48:51.954 IST [23708] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 11:48:51.965 IST [23708] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 11:48:51.965 IST [23708] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 11:48:52.051 IST [9408] LOG:  database system was shut down at 2026-02-14 11:48:44 IST
+2026-02-14 11:48:52.061 IST [23708] LOG:  database system is ready to accept connections
+2026-02-14 11:50:24.095 IST [161564] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 11:50:24.095 IST [161564] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 11:53:52.069 IST [115128] LOG:  checkpoint starting: time
+2026-02-14 11:54:02.306 IST [115128] LOG:  checkpoint complete: wrote 92 buffers (0.6%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=10.010 s, sync=0.163 s, total=10.239 s; sync files=125, longest=0.003 s, average=0.002 s; distance=808 kB, estimate=808 kB; lsn=0/1CFC2BF8, redo lsn=0/1CFC2B68
+2026-02-14 11:55:13.562 IST [23708] LOG:  client backend (PID 86064) was terminated by exception 0xC000013A
+2026-02-14 11:55:13.562 IST [23708] DETAIL:  Failed process was running: COMMIT
+2026-02-14 11:55:13.562 IST [23708] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 11:55:13.562 IST [23708] LOG:  terminating any other active server processes
+2026-02-14 11:55:13.575 IST [23708] LOG:  received fast shutdown request
+^C2026-02-14 11:55:47.297 IST [114664] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 11:55:47.306 IST [114664] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 11:55:47.307 IST [114664] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 11:55:47.566 IST [118748] LOG:  database system was interrupted; last known up at 2026-02-14 11:54:02 IST
+2026-02-14 11:55:50.678 IST [118748] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 11:55:50.685 IST [118748] LOG:  redo starts at 0/1CFC2B68
+2026-02-14 11:55:50.685 IST [118748] LOG:  invalid record length at 0/1CFC2CA8: expected at least 24, got 0
+2026-02-14 11:55:50.685 IST [118748] LOG:  redo done at 0/1CFC2C70 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-14 11:55:50.692 IST [77932] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 11:55:50.707 IST [77932] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.004 s, total=0.018 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1CFC2CA8, redo lsn=0/1CFC2CA8
+2026-02-14 11:55:50.715 IST [114664] LOG:  database system is ready to accept connections
+2026-02-14 11:58:24.138 IST [74348] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 11:58:24.138 IST [74348] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 12:00:08.624 IST [114664] LOG:  client backend (PID 19480) was terminated by exception 0xC000013A
+2026-02-14 12:00:08.624 IST [114664] DETAIL:  Failed process was running: COMMIT
+2026-02-14 12:00:08.624 IST [114664] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:00:08.625 IST [114664] LOG:  terminating any other active server processes
+2026-02-14 12:00:08.636 IST [114664] LOG:  received fast shutdown request
+2026-02-14 12:01:58.153 IST [117536] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:01:58.160 IST [117536] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:01:58.160 IST [117536] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:01:58.250 IST [56240] LOG:  database system was interrupted; last known up at 2026-02-14 11:55:50 IST
+2026-02-14 12:01:59.731 IST [56240] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:01:59.737 IST [56240] LOG:  redo starts at 0/1CFC2D20
+2026-02-14 12:01:59.897 IST [56240] LOG:  invalid record length at 0/1D056DC8: expected at least 24, got 0
+2026-02-14 12:01:59.897 IST [56240] LOG:  redo done at 0/1D056D90 system usage: CPU: user: 0.04 s, system: 0.06 s, elapsed: 0.15 s
+2026-02-14 12:01:59.904 IST [29940] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:02:00.031 IST [29940] LOG:  checkpoint complete: wrote 82 buffers (0.5%), wrote 3 SLRU buffers; 0 WAL file(s) added, 1 removed, 0 recycled; write=0.005 s, sync=0.102 s, total=0.130 s; sync files=56, longest=0.004 s, average=0.002 s; distance=592 kB, estimate=592 kB; lsn=0/1D056DC8, redo lsn=0/1D056DC8
+2026-02-14 12:02:00.047 IST [117536] LOG:  database system is ready to accept connections
+2026-02-14 12:02:59.786 IST [128512] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 12:02:59.786 IST [128512] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 12:03:44.668 IST [117536] LOG:  client backend (PID 128512) was terminated by exception 0xC000013A
+2026-02-14 12:03:44.668 IST [117536] DETAIL:  Failed process was running: ROLLBACK
+2026-02-14 12:03:44.668 IST [117536] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:03:44.669 IST [117536] LOG:  terminating any other active server processes
+2026-02-14 12:03:44.687 IST [117536] LOG:  received fast shutdown request
+^C2026-02-14 12:06:01.032 IST [10640] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:06:01.035 IST [10640] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:06:01.035 IST [10640] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:06:01.132 IST [18716] LOG:  database system was interrupted; last known up at 2026-02-14 12:02:00 IST
+2026-02-14 12:06:02.246 IST [18716] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:06:02.251 IST [18716] LOG:  redo starts at 0/1D056E40
+2026-02-14 12:06:02.252 IST [18716] LOG:  invalid record length at 0/1D060B88: expected at least 24, got 0
+2026-02-14 12:06:02.252 IST [18716] LOG:  redo done at 0/1D060B50 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-14 12:06:02.256 IST [18688] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:06:02.275 IST [18688] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.010 s, total=0.021 s; sync files=8, longest=0.002 s, average=0.002 s; distance=39 kB, estimate=39 kB; lsn=0/1D060B88, redo lsn=0/1D060B88
+2026-02-14 12:06:02.281 IST [10640] LOG:  database system is ready to accept connections
+2026-02-14 12:11:02.281 IST [18688] LOG:  checkpoint starting: time
+2026-02-14 12:11:02.784 IST [18688] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.425 s, sync=0.017 s, total=0.503 s; sync files=4, longest=0.011 s, average=0.005 s; distance=26 kB, estimate=38 kB; lsn=0/1D067478, redo lsn=0/1D067420
+2026-02-14 12:16:15.471 IST [10640] LOG:  client backend (PID 18496) was terminated by exception 0xC000013A
+2026-02-14 12:16:15.471 IST [10640] DETAIL:  Failed process was running: ROLLBACK
+2026-02-14 12:16:15.471 IST [10640] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:16:15.471 IST [10640] LOG:  terminating any other active server processes
+2026-02-14 12:16:15.476 IST [10640] LOG:  received fast shutdown request
+^C2026-02-14 12:16:58.335 IST [6352] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:16:58.342 IST [6352] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:16:58.342 IST [6352] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:16:58.459 IST [19572] LOG:  database system was interrupted; last known up at 2026-02-14 12:11:02 IST
+2026-02-14 12:16:59.647 IST [19572] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:16:59.650 IST [19572] LOG:  redo starts at 0/1D067420
+2026-02-14 12:16:59.650 IST [19572] LOG:  invalid record length at 0/1D067528: expected at least 24, got 0
+2026-02-14 12:16:59.650 IST [19572] LOG:  redo done at 0/1D0674F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-14 12:16:59.653 IST [17800] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:16:59.668 IST [17800] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.017 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1D067528, redo lsn=0/1D067528
+2026-02-14 12:16:59.673 IST [6352] LOG:  database system is ready to accept connections
+2026-02-14 12:21:12.955 IST [16444] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 12:21:12.955 IST [16444] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 12:21:37.615 IST [6352] LOG:  client backend (PID 16444) was terminated by exception 0xC000013A
+2026-02-14 12:21:37.615 IST [6352] DETAIL:  Failed process was running: ROLLBACK
+2026-02-14 12:21:37.615 IST [6352] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:21:37.615 IST [6352] LOG:  terminating any other active server processes
+2026-02-14 12:21:37.640 IST [6352] LOG:  received fast shutdown request
+^C2026-02-14 12:33:12.674 IST [3032] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:33:12.679 IST [3032] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:33:12.679 IST [3032] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:33:12.862 IST [9224] LOG:  database system was interrupted; last known up at 2026-02-14 12:21:48 IST
+2026-02-14 12:33:14.233 IST [9224] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:33:14.240 IST [9224] LOG:  redo starts at 0/1D067650
+2026-02-14 12:33:14.240 IST [9224] LOG:  invalid record length at 0/1D067688: expected at least 24, got 0
+2026-02-14 12:33:14.240 IST [9224] LOG:  redo done at 0/1D067650 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-14 12:33:14.249 IST [16008] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:33:14.273 IST [16008] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.005 s, total=0.027 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/1D067688, redo lsn=0/1D067688
+2026-02-14 12:33:14.285 IST [3032] LOG:  database system is ready to accept connections
+2026-02-14 12:37:01.187 IST [20536] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 12:37:01.187 IST [20536] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 12:38:14.281 IST [16008] LOG:  checkpoint starting: time
+2026-02-14 12:38:19.312 IST [16008] LOG:  checkpoint complete: wrote 45 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.936 s, sync=0.072 s, total=5.031 s; sync files=47, longest=0.003 s, average=0.002 s; distance=265 kB, estimate=265 kB; lsn=0/1D0A9BA8, redo lsn=0/1D0A9B18
+2026-02-14 12:38:56.227 IST [7988] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-14 12:38:56.227 IST [20536] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-14 12:43:59.033 IST [6612] FATAL:  password authentication failed for user "argo_user"
+2026-02-14 12:43:59.033 IST [6612] DETAIL:  Password does not match for user "argo_user".
+	Connection matched file "D:/Float-Chat-main/postgres_data/pg_hba.conf" line 117: "host    all             all             ::1/128                 password"
+2026-02-14 12:48:14.317 IST [16008] LOG:  checkpoint starting: time
+2026-02-14 12:48:14.663 IST [16008] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.329 s, sync=0.007 s, total=0.346 s; sync files=2, longest=0.005 s, average=0.004 s; distance=22 kB, estimate=240 kB; lsn=0/1D0AF3E0, redo lsn=0/1D0AF388
+2026-02-14 12:51:19.533 IST [3032] LOG:  client backend (PID 5960) was terminated by exception 0xC000013A
+2026-02-14 12:51:19.533 IST [3032] DETAIL:  Failed process was running: SELECT COUNT(*) FROM argo_profiles;
+2026-02-14 12:51:19.533 IST [3032] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:51:19.534 IST [3032] LOG:  terminating any other active server processes
+2026-02-14 12:51:19.543 IST [3032] LOG:  received fast shutdown request
+^C2026-02-14 12:51:19.676 IST [10040] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:51:19.680 IST [10040] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:51:19.680 IST [10040] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:51:19.778 IST [6772] LOG:  database system was interrupted; last known up at 2026-02-14 12:48:14 IST
+2026-02-14 12:51:20.772 IST [6772] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:51:20.775 IST [6772] LOG:  redo starts at 0/1D0AF388
+2026-02-14 12:51:21.097 IST [6772] LOG:  invalid record length at 0/23042EB0: expected at least 24, got 0
+2026-02-14 12:51:21.097 IST [6772] LOG:  redo done at 0/23042E78 system usage: CPU: user: 0.23 s, system: 0.07 s, elapsed: 0.32 s
+2026-02-14 12:51:21.175 IST [12356] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:51:21.405 IST [12356] LOG:  checkpoint complete: wrote 5738 buffers (35.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 6 recycled; write=0.052 s, sync=0.155 s, total=0.233 s; sync files=26, longest=0.084 s, average=0.006 s; distance=97870 kB, estimate=97870 kB; lsn=0/23042EB0, redo lsn=0/23042EB0
+2026-02-14 12:51:21.411 IST [10040] LOG:  database system is ready to accept connections
+2026-02-14 12:51:39.598 IST [10040] LOG:  background worker "logical replication launcher" (PID 616) was terminated by exception 0xC000013A
+2026-02-14 12:51:39.598 IST [10040] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 12:51:39.598 IST [10040] LOG:  terminating any other active server processes
+2026-02-14 12:51:39.611 IST [10040] LOG:  received fast shutdown request
+^C2026-02-14 12:51:50.508 IST [5344] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-14 12:51:50.512 IST [5344] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-14 12:51:50.512 IST [5344] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-14 12:51:50.616 IST [9360] LOG:  database system was interrupted; last known up at 2026-02-14 12:51:21 IST
+2026-02-14 12:51:51.741 IST [9360] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 12:51:51.744 IST [9360] LOG:  invalid record length at 0/23042F28: expected at least 24, got 0
+2026-02-14 12:51:51.744 IST [9360] LOG:  redo is not required
+2026-02-14 12:51:51.747 IST [15476] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-14 12:51:51.757 IST [15476] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.012 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/23042F28, redo lsn=0/23042F28
+2026-02-14 12:51:51.761 IST [5344] LOG:  database system is ready to accept connections
+2026-02-14 12:54:56.649 IST [9384] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 12:54:56.649 IST [9384] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 12:56:21.416 IST [5980] ERROR:  syntax error at or near "SELECT" at character 10
+2026-02-14 12:56:21.416 IST [5980] STATEMENT:  SELECT *
+	SELECT COUNT(*) FROM argo_profiles;
+2026-02-14 12:56:51.762 IST [15476] LOG:  checkpoint starting: time
+2026-02-14 12:56:52.331 IST [15476] LOG:  checkpoint complete: wrote 5 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.543 s, sync=0.007 s, total=0.570 s; sync files=3, longest=0.003 s, average=0.003 s; distance=36 kB, estimate=36 kB; lsn=0/2304C1F0, redo lsn=0/2304C198
+2026-02-14 13:01:51.346 IST [15476] LOG:  checkpoint starting: time
+2026-02-14 13:06:21.083 IST [15476] LOG:  checkpoint complete: wrote 5068 buffers (30.9%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 4 recycled; write=269.683 s, sync=0.026 s, total=269.737 s; sync files=18, longest=0.003 s, average=0.002 s; distance=70949 kB, estimate=70949 kB; lsn=0/2BD8DB90, redo lsn=0/27595768
+2026-02-14 13:06:34.839 IST [16540] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-14 13:06:34.839 IST [16540] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-14 13:39:25.939 IST [5344] LOG:  client backend (PID 16540) was terminated by exception 0xC000013A
+2026-02-14 13:39:25.939 IST [5344] DETAIL:  Failed process was running: ROLLBACK
+2026-02-14 13:39:25.939 IST [5344] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-14 13:39:25.940 IST [5344] LOG:  terminating any other active server processes
+2026-02-14 13:39:25.987 IST [5344] LOG:  all server processes terminated; reinitializing
+2026-02-14 13:39:26.167 IST [21108] LOG:  database system was interrupted; last known up at 2026-02-14 13:06:21 IST
+2026-02-14 13:39:27.469 IST [21108] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-14 13:39:27.480 IST [21108] LOG:  redo starts at 0/27595768
+2026-02-14 13:39:27.637 IST [5344] LOG:  received fast shutdown request
+^C2026-02-16 11:30:39.431 IST [14040] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-16 11:30:39.435 IST [14040] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-16 11:30:39.435 IST [14040] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-16 11:30:39.526 IST [20508] LOG:  database system was interrupted while in recovery at 2026-02-14 13:39:27 IST
+2026-02-16 11:30:39.526 IST [20508] HINT:  This probably means that some data is corrupted and you will have to use the last backup for recovery.
+2026-02-16 11:30:39.732 IST [20700] FATAL:  the database system is starting up
+2026-02-16 11:30:40.759 IST [20508] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-16 11:30:40.766 IST [20508] LOG:  redo starts at 0/27595768
+2026-02-16 11:30:41.015 IST [20508] LOG:  invalid record length at 0/2BD8DC40: expected at least 24, got 0
+2026-02-16 11:30:41.015 IST [20508] LOG:  redo done at 0/2BD8DC08 system usage: CPU: user: 0.10 s, system: 0.09 s, elapsed: 0.25 s
+2026-02-16 11:30:41.020 IST [6644] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-16 11:30:41.210 IST [6644] LOG:  checkpoint complete: wrote 7304 buffers (44.6%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 4 recycled; write=0.067 s, sync=0.104 s, total=0.192 s; sync files=20, longest=0.041 s, average=0.006 s; distance=73697 kB, estimate=73697 kB; lsn=0/2BD8DC40, redo lsn=0/2BD8DC40
+2026-02-16 11:30:41.216 IST [14040] LOG:  database system is ready to accept connections
+2026-02-16 11:35:41.211 IST [6644] LOG:  checkpoint starting: time
+2026-02-16 11:37:15.300 IST [20976] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-16 11:37:16.186 IST [14040] LOG:  background worker "logical replication launcher" (PID 21044) was terminated by exception 0xC000013A
+2026-02-16 11:37:16.186 IST [14040] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-16 11:37:16.187 IST [14040] LOG:  terminating any other active server processes
+2026-02-16 11:37:16.241 IST [14040] LOG:  received fast shutdown request
+^C2026-02-16 11:37:50.925 IST [21468] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-16 11:37:50.940 IST [21468] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-16 11:37:50.940 IST [21468] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-16 11:37:51.064 IST [12804] LOG:  database system was interrupted; last known up at 2026-02-16 11:30:41 IST
+2026-02-16 11:37:51.256 IST [8912] FATAL:  the database system is starting up
+2026-02-16 11:37:52.180 IST [12804] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-16 11:37:52.186 IST [12804] LOG:  redo starts at 0/2BD8DCB8
+2026-02-16 11:37:52.202 IST [12804] LOG:  invalid record length at 0/2C498458: expected at least 24, got 0
+2026-02-16 11:37:52.203 IST [12804] LOG:  redo done at 0/2C498420 system usage: CPU: user: 0.00 s, system: 0.01 s, elapsed: 0.01 s
+2026-02-16 11:37:52.207 IST [1420] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-16 11:37:52.236 IST [1420] LOG:  checkpoint complete: wrote 908 buffers (5.5%), wrote 3 SLRU buffers; 0 WAL file(s) added, 1 removed, 0 recycled; write=0.010 s, sync=0.011 s, total=0.031 s; sync files=5, longest=0.006 s, average=0.003 s; distance=7210 kB, estimate=7210 kB; lsn=0/2C498458, redo lsn=0/2C498458
+2026-02-16 11:37:52.241 IST [21468] LOG:  database system is ready to accept connections
+2026-02-16 11:40:33.899 IST [19496] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-16 11:40:33.899 IST [19496] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-16 11:42:52.249 IST [1420] LOG:  checkpoint starting: time
+2026-02-16 11:44:30.442 IST [1420] LOG:  checkpoint complete: wrote 906 buffers (5.5%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=98.042 s, sync=0.087 s, total=98.194 s; sync files=3, longest=0.062 s, average=0.029 s; distance=7203 kB, estimate=7209 kB; lsn=0/2CBA13C0, redo lsn=0/2CBA1330
+2026-02-16 11:47:22.759 IST [19496] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-02-16 11:47:22.759 IST [19496] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-02-16 11:52:52.447 IST [1420] LOG:  checkpoint starting: time
+2026-02-16 11:52:54.475 IST [1420] LOG:  checkpoint complete: wrote 18 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.915 s, sync=0.052 s, total=2.029 s; sync files=2, longest=0.050 s, average=0.026 s; distance=139 kB, estimate=6502 kB; lsn=0/2CBC40F0, redo lsn=0/2CBC4098
+2026-02-16 11:57:52.483 IST [1420] LOG:  checkpoint starting: time
+2026-02-16 11:57:52.835 IST [1420] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.336 s, sync=0.004 s, total=0.353 s; sync files=2, longest=0.002 s, average=0.002 s; distance=17 kB, estimate=5853 kB; lsn=0/2CBC86A8, redo lsn=0/2CBC8650
+2026-02-16 12:10:54.276 IST [19496] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-02-16 12:12:52.127 IST [1420] LOG:  checkpoint starting: time
+2026-02-16 12:14:44.032 IST [21468] LOG:  client backend (PID 22000) was terminated by exception 0xC000013A
+2026-02-16 12:14:44.032 IST [21468] DETAIL:  Failed process was running: ROLLBACK
+2026-02-16 12:14:44.032 IST [21468] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-16 12:14:44.032 IST [21468] LOG:  terminating any other active server processes
+2026-02-16 12:14:44.077 IST [21468] LOG:  all server processes terminated; reinitializing
+2026-02-16 12:14:59.010 IST [18832] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-16 12:14:59.018 IST [18832] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-16 12:14:59.018 IST [18832] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-16 12:14:59.263 IST [15128] LOG:  database system was interrupted; last known up at 2026-02-16 11:57:52 IST
+2026-02-16 12:15:00.689 IST [15128] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-16 12:15:00.698 IST [15128] LOG:  redo starts at 0/2CBC8650
+2026-02-16 12:15:01.223 IST [15128] LOG:  invalid record length at 0/35786FB8: expected at least 24, got 0
+2026-02-16 12:15:01.223 IST [15128] LOG:  redo done at 0/35786F80 system usage: CPU: user: 0.32 s, system: 0.10 s, elapsed: 0.52 s
+2026-02-16 12:15:01.276 IST [21216] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-16 12:15:01.740 IST [21216] LOG:  checkpoint complete: wrote 12615 buffers (77.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 9 recycled; write=0.143 s, sync=0.282 s, total=0.468 s; sync files=20, longest=0.093 s, average=0.015 s; distance=143098 kB, estimate=143098 kB; lsn=0/35786FB8, redo lsn=0/35786FB8
+2026-02-16 12:15:01.755 IST [18832] LOG:  database system is ready to accept connections
+2026-02-16 12:19:15.703 IST [18832] LOG:  client backend (PID 16840) was terminated by exception 0xC000013A
+2026-02-16 12:19:15.703 IST [18832] DETAIL:  Failed process was running: ROLLBACK
+2026-02-16 12:19:15.703 IST [18832] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-16 12:19:15.703 IST [18832] LOG:  terminating any other active server processes
+2026-02-16 12:19:15.733 IST [18832] LOG:  all server processes terminated; reinitializing
+^C2026-02-26 10:56:57.147 IST [51316] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-26 10:56:57.157 IST [51316] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-26 10:56:57.157 IST [51316] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-26 10:56:57.350 IST [58564] LOG:  database system was interrupted; last known up at 2026-02-16 12:15:01 IST
+2026-02-26 10:56:58.337 IST [58876] FATAL:  the database system is starting up
+2026-02-26 10:56:59.144 IST [58564] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-26 10:56:59.150 IST [58564] LOG:  redo starts at 0/35787030
+2026-02-26 10:56:59.161 IST [58564] LOG:  invalid record length at 0/35AF4AC8: expected at least 24, got 0
+2026-02-26 10:56:59.161 IST [58564] LOG:  redo done at 0/35AF4A90 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-02-26 10:56:59.166 IST [58600] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-26 10:56:59.193 IST [58600] LOG:  checkpoint complete: wrote 443 buffers (2.7%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.011 s, total=0.030 s; sync files=6, longest=0.005 s, average=0.002 s; distance=3510 kB, estimate=3510 kB; lsn=0/35AF4AC8, redo lsn=0/35AF4AC8
+2026-02-26 10:56:59.199 IST [51316] LOG:  database system is ready to accept connections
+2026-02-26 11:01:59.197 IST [58600] LOG:  checkpoint starting: time
+2026-02-26 11:02:47.567 IST [58600] LOG:  checkpoint complete: wrote 444 buffers (2.7%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=48.324 s, sync=0.021 s, total=48.372 s; sync files=3, longest=0.018 s, average=0.007 s; distance=3513 kB, estimate=3513 kB; lsn=0/35E64BE8, redo lsn=0/35E62F48
+2026-02-26 12:31:11.211 IST [51316] LOG:  client backend (PID 18648) was terminated by exception 0xC000013A
+2026-02-26 12:31:11.211 IST [51316] DETAIL:  Failed process was running: ROLLBACK
+2026-02-26 12:31:11.211 IST [51316] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-26 12:31:11.212 IST [51316] LOG:  terminating any other active server processes
+2026-02-26 12:31:11.253 IST [51316] LOG:  received fast shutdown request
+^C2026-02-26 12:38:24.005 IST [15532] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-02-26 12:38:24.018 IST [15532] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-26 12:38:24.018 IST [15532] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-26 12:38:24.203 IST [12584] LOG:  database system was interrupted; last known up at 2026-02-26 11:02:47 IST
+2026-02-26 12:38:25.798 IST [12584] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-02-26 12:38:25.808 IST [12584] LOG:  redo starts at 0/35E62F48
+2026-02-26 12:38:25.810 IST [12584] LOG:  invalid record length at 0/35E64C98: expected at least 24, got 0
+2026-02-26 12:38:25.811 IST [12584] LOG:  redo done at 0/35E64C60 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-02-26 12:38:25.818 IST [2556] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-02-26 12:38:25.840 IST [2556] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.006 s, total=0.024 s; sync files=3, longest=0.002 s, average=0.002 s; distance=7 kB, estimate=7 kB; lsn=0/35E64C98, redo lsn=0/35E64C98
+2026-02-26 12:38:25.848 IST [15532] LOG:  database system is ready to accept connections
+2026-02-26 20:47:49.539 IST [15532] LOG:  client backend (PID 19392) was terminated by exception 0xC000013A
+2026-02-26 20:47:49.539 IST [15532] DETAIL:  Failed process was running: SELECT COUNT(*) as total_records FROM argo_profiles LIMIT 1;
+2026-02-26 20:47:49.539 IST [15532] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-02-26 20:47:49.539 IST [15532] LOG:  terminating any other active server processes
+^C2026-03-17 11:21:21.792 IST [17384] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-03-17 11:21:21.802 IST [17384] LOG:  listening on IPv6 address "::1", port 5432
+2026-03-17 11:21:21.802 IST [17384] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-03-17 11:21:22.132 IST [18772] LOG:  database system was interrupted; last known up at 2026-02-26 12:38:25 IST
+2026-03-17 11:21:24.084 IST [18772] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-03-17 11:21:24.090 IST [18772] LOG:  redo starts at 0/35E64D10
+2026-03-17 11:21:24.090 IST [18772] LOG:  invalid record length at 0/35E64D48: expected at least 24, got 0
+2026-03-17 11:21:24.091 IST [18772] LOG:  redo done at 0/35E64D10 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-03-17 11:21:24.095 IST [10292] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-03-17 11:21:24.110 IST [10292] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.004 s, total=0.017 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35E64D48, redo lsn=0/35E64D48
+2026-03-17 11:21:24.118 IST [17384] LOG:  database system is ready to accept connections
+2026-03-17 11:26:24.110 IST [10292] LOG:  checkpoint starting: time
+2026-03-17 11:26:24.293 IST [10292] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.114 s, sync=0.011 s, total=0.183 s; sync files=1, longest=0.011 s, average=0.011 s; distance=7 kB, estimate=7 kB; lsn=0/35E66A60, redo lsn=0/35E66A08
+2026-03-17 11:46:24.330 IST [10292] LOG:  checkpoint starting: time
+2026-03-17 11:46:24.834 IST [10292] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.441 s, sync=0.055 s, total=0.506 s; sync files=3, longest=0.051 s, average=0.019 s; distance=26 kB, estimate=26 kB; lsn=0/35E6D5D8, redo lsn=0/35E6D580
+2026-03-17 11:51:24.827 IST [10292] LOG:  checkpoint starting: time
+2026-03-17 11:51:34.559 IST [10292] LOG:  checkpoint complete: wrote 88 buffers (0.5%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=9.663 s, sync=0.052 s, total=9.732 s; sync files=2, longest=0.051 s, average=0.026 s; distance=699 kB, estimate=699 kB; lsn=0/35F1C590, redo lsn=0/35F1C500
+2026-03-17 15:07:38.895 IST [17384] LOG:  client backend (PID 12872) was terminated by exception 0xC000013A
+2026-03-17 15:07:38.895 IST [17384] DETAIL:  Failed process was running: ROLLBACK
+2026-03-17 15:07:38.895 IST [17384] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-03-17 15:07:38.895 IST [17384] LOG:  terminating any other active server processes
+2026-03-17 15:07:38.918 IST [17384] LOG:  all server processes terminated; reinitializing
+^C2026-03-17 15:08:44.273 IST [14804] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-03-17 15:08:44.277 IST [14804] LOG:  listening on IPv6 address "::1", port 5432
+2026-03-17 15:08:44.277 IST [14804] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-03-17 15:08:44.416 IST [12104] LOG:  database system was interrupted; last known up at 2026-03-17 11:51:34 IST
+2026-03-17 15:08:45.562 IST [12104] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-03-17 15:08:45.567 IST [12104] LOG:  redo starts at 0/35F1C500
+2026-03-17 15:08:45.568 IST [12104] LOG:  invalid record length at 0/35F1C640: expected at least 24, got 0
+2026-03-17 15:08:45.568 IST [12104] LOG:  redo done at 0/35F1C608 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-03-17 15:08:45.572 IST [732] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-03-17 15:08:45.583 IST [732] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.014 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35F1C640, redo lsn=0/35F1C640
+2026-03-17 15:08:45.588 IST [14804] LOG:  database system is ready to accept connections
+2026-03-17 15:13:26.734 IST [1596] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-03-17 15:13:26.734 IST [1596] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-03-17 15:16:54.048 IST [5176] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-03-17 15:16:54.048 IST [5176] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-03-17 15:19:26.999 IST [5176] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-03-17 15:19:27.825 IST [14804] LOG:  client backend (PID 1596) was terminated by exception 0xC000013A
+2026-03-17 15:19:27.825 IST [14804] DETAIL:  Failed process was running: ROLLBACK
+2026-03-17 15:19:27.825 IST [14804] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-03-17 15:19:27.825 IST [14804] LOG:  terminating any other active server processes
+2026-03-17 15:19:27.842 IST [14804] LOG:  all server processes terminated; reinitializing
+^C2026-04-29 09:29:09.297 IST [20304] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-04-29 09:29:09.305 IST [20304] LOG:  listening on IPv6 address "::1", port 5432
+2026-04-29 09:29:09.305 IST [20304] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-04-29 09:29:09.436 IST [27980] LOG:  database system was interrupted; last known up at 2026-03-17 15:08:45 IST
+2026-04-29 09:29:11.488 IST [27980] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-04-29 09:29:11.507 IST [27980] LOG:  redo starts at 0/35F1C6B8
+2026-04-29 09:29:11.508 IST [27980] LOG:  invalid record length at 0/35F1C6F0: expected at least 24, got 0
+2026-04-29 09:29:11.508 IST [27980] LOG:  redo done at 0/35F1C6B8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-04-29 09:29:11.519 IST [25340] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-04-29 09:29:11.541 IST [25340] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.005 s, total=0.026 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/35F1C6F0, redo lsn=0/35F1C6F0
+2026-04-29 09:29:11.549 IST [20304] LOG:  database system is ready to accept connections
+2026-04-29 09:33:52.291 IST [20304] LOG:  client backend (PID 1472) was terminated by exception 0xC000013A
+2026-04-29 09:33:52.291 IST [20304] DETAIL:  Failed process was running: ROLLBACK
+2026-04-29 09:33:52.291 IST [20304] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-04-29 09:33:52.291 IST [20304] LOG:  terminating any other active server processes
+2026-04-29 09:33:52.341 IST [20304] LOG:  all server processes terminated; reinitializing
+^C2026-04-29 09:38:35.092 IST [9936] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-04-29 09:38:35.096 IST [9936] LOG:  listening on IPv6 address "::1", port 5432
+2026-04-29 09:38:35.096 IST [9936] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-04-29 09:38:35.355 IST [836] LOG:  database system was interrupted; last known up at 2026-04-29 09:29:11 IST
+2026-04-29 09:38:35.429 IST [5580] FATAL:  the database system is starting up
+2026-04-29 09:38:36.499 IST [836] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-04-29 09:38:36.505 IST [836] LOG:  redo starts at 0/35F1C768
+2026-04-29 09:38:36.505 IST [836] LOG:  invalid record length at 0/35F1C7A0: expected at least 24, got 0
+2026-04-29 09:38:36.505 IST [836] LOG:  redo done at 0/35F1C768 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-04-29 09:38:36.509 IST [9804] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-04-29 09:38:36.522 IST [9804] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.004 s, total=0.015 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35F1C7A0, redo lsn=0/35F1C7A0
+2026-04-29 09:38:36.527 IST [9936] LOG:  database system is ready to accept connections
+2026-04-29 10:07:19.520 IST [9936] LOG:  client backend (PID 15520) was terminated by exception 0xC000013A
+2026-04-29 10:07:19.520 IST [9936] DETAIL:  Failed process was running: ROLLBACK
+2026-04-29 10:07:19.520 IST [9936] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-04-29 10:07:19.520 IST [9936] LOG:  terminating any other active server processes
+2026-04-29 10:07:19.576 IST [9936] LOG:  received fast shutdown request
+^C2026-04-29 10:08:41.575 IST [26916] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-04-29 10:08:41.581 IST [26916] LOG:  listening on IPv6 address "::1", port 5432
+2026-04-29 10:08:41.581 IST [26916] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-04-29 10:08:41.786 IST [7304] LOG:  database system was interrupted; last known up at 2026-04-29 09:38:36 IST
+2026-04-29 10:08:42.848 IST [7304] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-04-29 10:08:42.853 IST [7304] LOG:  redo starts at 0/35F1C818
+2026-04-29 10:08:42.853 IST [7304] LOG:  invalid record length at 0/35F1C850: expected at least 24, got 0
+2026-04-29 10:08:42.853 IST [7304] LOG:  redo done at 0/35F1C818 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-04-29 10:08:42.856 IST [27644] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-04-29 10:08:42.867 IST [27644] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.014 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35F1C850, redo lsn=0/35F1C850
+2026-04-29 10:08:42.872 IST [26916] LOG:  database system is ready to accept connections
+2026-04-29 10:19:52.631 IST [27644] LOG:  checkpoint starting: time
+2026-04-29 10:19:52.886 IST [27644] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.227 s, sync=0.006 s, total=0.260 s; sync files=2, longest=0.003 s, average=0.003 s; distance=11 kB, estimate=11 kB; lsn=0/35F1F528, redo lsn=0/35F1F4D0
+2026-04-29 10:56:36.648 IST [26916] LOG:  could not reserve shared memory region (addr=0000022572DE0000) for child 000000000000165C: error code 487
+2026-04-29 11:01:31.709 IST [1888] ERROR:  column "argo_profiles.temperature" must appear in the GROUP BY clause or be used in an aggregate function at character 53
+2026-04-29 11:01:31.709 IST [1888] STATEMENT:  SELECT DISTINCT float_id, MAX(time) as latest_time, temperature, salinity
+	FROM argo_profiles
+	WHERE time > NOW() - INTERVAL '30 days'
+	GROUP BY float_id
+	ORDER BY latest_time DESC
+	LIMIT 20;
+2026-04-29 11:02:27.746 IST [26916] LOG:  client backend (PID 1888) was terminated by exception 0xC000013A
+2026-04-29 11:02:27.746 IST [26916] DETAIL:  Failed process was running: ROLLBACK
+2026-04-29 11:02:27.746 IST [26916] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-04-29 11:02:27.746 IST [26916] LOG:  terminating any other active server processes
+2026-04-29 11:02:27.762 IST [26916] LOG:  all server processes terminated; reinitializing
+2026-04-29 11:03:03.723 IST [21096] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-04-29 11:03:03.728 IST [21096] LOG:  listening on IPv6 address "::1", port 5432
+2026-04-29 11:03:03.728 IST [21096] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-04-29 11:03:03.845 IST [23364] LOG:  database system was interrupted; last known up at 2026-04-29 10:19:52 IST
+2026-04-29 11:03:05.020 IST [23364] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-04-29 11:03:05.027 IST [23364] LOG:  redo starts at 0/35F1F4D0
+2026-04-29 11:03:05.027 IST [23364] LOG:  invalid record length at 0/35F1F5D8: expected at least 24, got 0
+2026-04-29 11:03:05.028 IST [23364] LOG:  redo done at 0/35F1F5A0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-04-29 11:03:05.033 IST [26820] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-04-29 11:03:05.046 IST [26820] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.003 s, total=0.015 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35F1F5D8, redo lsn=0/35F1F5D8
+2026-04-29 11:03:05.051 IST [21096] LOG:  database system is ready to accept connections
+2026-04-29 12:10:15.042 IST [21096] LOG:  client backend (PID 6300) was terminated by exception 0xC000013A
+2026-04-29 12:10:15.042 IST [21096] DETAIL:  Failed process was running: ROLLBACK
+2026-04-29 12:10:15.042 IST [21096] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-04-29 12:10:15.043 IST [21096] LOG:  terminating any other active server processes
+2026-04-29 12:10:15.082 IST [21096] LOG:  all server processes terminated; reinitializing
+^C2026-05-22 09:18:16.573 IST [9168] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-05-22 09:18:16.584 IST [9168] LOG:  listening on IPv6 address "::1", port 5432
+2026-05-22 09:18:16.584 IST [9168] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-05-22 09:18:16.938 IST [20736] LOG:  database system was interrupted; last known up at 2026-04-29 11:03:05 IST
+2026-05-22 09:18:19.689 IST [20736] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-05-22 09:18:19.698 IST [20736] LOG:  redo starts at 0/35F1F650
+2026-05-22 09:18:19.698 IST [20736] LOG:  invalid record length at 0/35F1F688: expected at least 24, got 0
+2026-05-22 09:18:19.698 IST [20736] LOG:  redo done at 0/35F1F650 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-05-22 09:18:19.705 IST [15996] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-05-22 09:18:19.726 IST [15996] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.004 s, total=0.024 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35F1F688, redo lsn=0/35F1F688
+2026-05-22 09:18:19.743 IST [9168] LOG:  database system is ready to accept connections
+2026-05-22 11:33:33.979 IST [9168] LOG:  client backend (PID 6184) was terminated by exception 0xC000013A
+2026-05-22 11:33:33.979 IST [9168] DETAIL:  Failed process was running: ROLLBACK
+2026-05-22 11:33:33.979 IST [9168] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-05-22 11:33:33.980 IST [9168] LOG:  terminating any other active server processes
+2026-05-22 11:33:34.005 IST [9168] LOG:  received fast shutdown request
+^C2026-05-22 11:34:22.562 IST [13540] LOG:  starting PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-05-22 11:34:22.567 IST [13540] LOG:  listening on IPv6 address "::1", port 5432
+2026-05-22 11:34:22.567 IST [13540] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-05-22 11:34:22.718 IST [21132] LOG:  database system was interrupted; last known up at 2026-05-22 09:18:19 IST
+2026-05-22 11:34:24.347 IST [21132] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-05-22 11:34:24.358 IST [21132] LOG:  redo starts at 0/35F1F700
+2026-05-22 11:34:24.358 IST [21132] LOG:  invalid record length at 0/35F1F738: expected at least 24, got 0
+2026-05-22 11:34:24.359 IST [21132] LOG:  redo done at 0/35F1F700 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-05-22 11:34:24.368 IST [26520] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-05-22 11:34:24.397 IST [26520] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.004 s, total=0.033 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/35F1F738, redo lsn=0/35F1F738
+2026-05-22 11:34:24.413 IST [13540] LOG:  database system is ready to accept connections
+2026-05-22 12:53:21.860 IST [13540] LOG:  client backend (PID 14560) was terminated by exception 0xC000013A
+2026-05-22 12:53:21.860 IST [13540] DETAIL:  Failed process was running: ROLLBACK
+2026-05-22 12:53:21.860 IST [13540] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-05-22 12:53:21.861 IST [13540] LOG:  terminating any other active server processes
+^C

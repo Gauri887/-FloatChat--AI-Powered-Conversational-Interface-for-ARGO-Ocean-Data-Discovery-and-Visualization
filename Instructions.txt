@@ -1,0 +1,39 @@
+In the Quickconnect bar at the top:
+Host: ftp.ifremer.fr
+Username: anonymous
+Password: your_email@example.com
+Port: 21
+Click Quickconnect.
+
+---
+
+# Virtual Envirnment activation Script 
+cd net
+.venv\Scripts\activate
+
+---
+
+# Make sure ollama is running
+1) open cmd and run = ollama run llama3.2:latest
+- to check what are the llm present locally run = ollama list
+
+--- 
+
+# To Truncate the posgress-DB
+1) open psql shell in start menu
+2) press enter until it asks for the password 
+3) enter password = 123123
+4) copy-paste this = \c argo_db
+5) copy-paste this = TRUNCATE TABLE argo_profiles, float_metadata, spatial_ref_sys RESTART IDENTITY;
+6) \q and press enter
+
+---
+
+# Runing Frontend Command
+ streamlit run dashboard.py 
+
+# Data Processing Command
+ python data_processing_verbose.py
+
+# PGadmin table query
+SELECT * FROM argo_profiles ORDER BY id ASC;
