@@ -137,3 +137,6 @@ This is what happens every time a user asks a question in the chatbot.
 * Integrate additional in-situ datasets (BGC, gliders, buoys).
 * Extend the pipeline to support satellite datasets.
 * Implement a more advanced caching layer for frequently asked questions.
+
+Contributor: Riddhi Jagdale
+
